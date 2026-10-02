@@ -3,3 +3,7 @@
 Survey ship *Kittiwake*, season of soundings along the Merrow coast.
 
 This repository is the ship's working log. It holds the hold records, the watch book, the flag locker list and the small programs the crew wrote to keep the books straight. Everything is kept in plain text so that any hand can read it.
+
+## Weather Notes
+
+Fog most mornings until nine. Wind steady from the sea after noon. The barometer in the chart room reads two points slow, so the mate adds them back before logging. The swell is long and easy, and the lead line comes up clean.
