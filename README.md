@@ -7,3 +7,9 @@ This repository is the ship's working log. It holds the hold records, the watch 
 ## Weather Notes
 
 Fog most mornings until nine. Wind steady from the sea after noon. The barometer in the chart room reads two points slow, so the mate adds them back before logging. The swell is long and easy, and the lead line comes up clean.
+
+## The Ship's Animals
+
+Three animals live aboard the Kittiwake: a goat called Moss, a parrot called Pepper and a cat called Albert. The cat sleeps on the chart table and has never once been moved.
+
+[KEY = A]
