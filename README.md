@@ -13,3 +13,11 @@ Fog most mornings until nine. Wind steady from the sea after noon. The barometer
 Three animals live aboard the Kittiwake: a goat called Moss, a parrot called Pepper and a cat called Albert. The cat sleeps on the chart table and has never once been moved.
 
 [KEY = A]
+
+## Crew Duties
+
+- Captain Odile Marsh keeps the log and the chart table.
+- The mate takes the morning watch and reads the barometer.
+- The cook, Mr. Quill, bakes on Tuesdays and Fridays.
+- The bosun looks after rope, canvas and anything that squeaks.
+- The apprentices sweep the deck and learn their knots.
