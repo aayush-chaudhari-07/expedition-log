@@ -21,3 +21,9 @@ Three animals live aboard the Kittiwake: a goat called Moss, a parrot called Pep
 - The cook, Mr. Quill, bakes on Tuesdays and Fridays.
 - The bosun looks after rope, canvas and anything that squeaks.
 - The apprentices sweep the deck and learn their knots.
+
+## The Galley Shelf
+
+Three jars sit on the cook's top shelf: one holds salt, one holds pepper and one holds vinegar. The jar with the red lid is the vinegar, and the cook guards it carefully.
+
+[KEY = V]
