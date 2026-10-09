@@ -27,3 +27,7 @@ Three animals live aboard the Kittiwake: a goat called Moss, a parrot called Pep
 Three jars sit on the cook's top shelf: one holds salt, one holds pepper and one holds vinegar. The jar with the red lid is the vinegar, and the cook guards it carefully.
 
 [KEY = V]
+
+## Charts On Board
+
+Three charts are kept flat in the chart room: the coast sheet, the harbour plan and the sounding book. The sounding book is the only one allowed on deck, and only in dry weather.
