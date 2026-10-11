@@ -31,3 +31,9 @@ Three jars sit on the cook's top shelf: one holds salt, one holds pepper and one
 ## Charts On Board
 
 Three charts are kept flat in the chart room: the coast sheet, the harbour plan and the sounding book. The sounding book is the only one allowed on deck, and only in dry weather.
+
+## Flag Locker
+
+Three flags hang in the locker: Blue Peter, Red Ensign and Swallowtail. The Swallowtail is the one with the forked tail, and the signal officer checks all three every morning.
+
+[KEY = S]
