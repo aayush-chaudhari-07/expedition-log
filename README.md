@@ -37,3 +37,9 @@ Three charts are kept flat in the chart room: the coast sheet, the harbour plan 
 Three flags hang in the locker: Blue Peter, Red Ensign and Swallowtail. The Swallowtail is the one with the forked tail, and the signal officer checks all three every morning.
 
 [KEY = S]
+
+## Where Things Live
+
+- `src/` holds the ship's small programs.
+- The log itself is this page.
+- Spare candles are in the third drawer.
